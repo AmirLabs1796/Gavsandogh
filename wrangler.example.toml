@@ -1,0 +1,21 @@
+# Example only. Replace the IDs with your own Cloudflare resource IDs.
+name = "gavsandogh"
+main = "worker.js"
+compatibility_date = "2026-12-03"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "REPLACE_WITH_YOUR_D1_DATABASE_NAME"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[[kv_namespaces]]
+binding = "FILES"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+# Optional variables/secrets:
+# [vars]
+# ALLOW_SIGNUP = "true"
+#
+# Set secrets with Wrangler/Cloudflare Dashboard, never commit their values:
+# ADMIN_TOKEN
+# ANDROID_APK_URL (ordinary variable is also supported by the Worker)
